@@ -4,7 +4,7 @@
 
 Sitio web estático de conversión y experiencia 3D interactiva en tiempo real para **Party Fit Prado 24/7** (gimnasio de fuerza en La Paz, Bolivia), construido con **Astro**, **Three.js (Vanilla TypeScript)**, **GSAP + Lenis** y modelos animados horneados en **Blender**, desplegado en **Cloudflare Pages**.
 
-- **Sitio en producción:** [`https://partyfitprado.bo`](https://partyfitprado.bo) *(o enlace a tu demo)*
+- **Sitio en producción:** [`https://paola-fitness-web.mirkex-guitar.workers.dev/`](https://paola-fitness-web.mirkex-guitar.workers.dev/) *(o enlace a tu demo)*
 - **Stack principal:** Astro (Static SSG) · TypeScript (`strictest`) · Three.js · GSAP ScrollTrigger · Lenis · `@gltf-transform` · Playwright · Lighthouse CI
 
 ---
